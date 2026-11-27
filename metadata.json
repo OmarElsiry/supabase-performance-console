@@ -1,0 +1,6 @@
+{
+  "name": "Supabase Performance & Connectivity Console",
+  "description": "High-performance Express API proxy, bounded LRU caching engine, PostgreSQL index & RLS optimization suite, and live Supabase server diagnostics console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
